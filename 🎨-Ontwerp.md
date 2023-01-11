@@ -20,7 +20,6 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 [Link](https://www.figma.com/file/3viPDwewilg2pyf3WYiWRd/Untitled?node-id=1%3A48&t=AhSWrfRR4US1gCZQ-0) naar het Figma prototype
 
 ![fitcheck-home-page](https://user-images.githubusercontent.com/34651215/211917261-e3776c19-416f-486a-b690-e7c702883fb8.png)
-![fitheck-detail-workout-page](https://user-images.githubusercontent.com/34651215/211917271-764916c7-1f28-416f-bd1c-9ba90a65b908.png)
-
+![fitheck-detail-workout-page](https://user-images.githubusercontent.com/34651215/211917688-16f948c5-5bb8-4523-b9ed-0f82deb9380d.png)
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
