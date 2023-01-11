@@ -11,7 +11,7 @@ Verder heb ik het headless CMS Hygraph gebruikt. Hierbij worden er maaltijden en
 ![image](https://user-images.githubusercontent.com/34651215/211908775-59bc9569-a386-4046-bd30-56e95cc4af93.png)
 
 ### GraphQL Query
-Met behulp van de query heb ik de data kunnen ophalen vanuit het CMS.
+Met behulp van de query heb ik de workout data kunnen ophalen vanuit het CMS.
 
 ```js
 export const workoutsQuery = `query Workouts {
@@ -25,4 +25,7 @@ export const workoutsQuery = `query Workouts {
       workoutDescription
     }}`;
 ```
+
+Na de bouwfase, ben ik verder gegaan naar de testfase.
+
 
