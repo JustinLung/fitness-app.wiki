@@ -49,6 +49,19 @@ export default function Home({ workouts, meals }: any) {
       </CardSlider>
 }
 ```
+
+## Chakra-UI
+ChakraUI is een UI component library waar je snel en makkelijk UI's kan maken. Aangezien React niet heel erg handig is om met CSS te gaan schrijven, zijn libraries zoals Chakra erg handig om snel en makkelijk UI's te maken.
+
+### A11Y
+Aangezien ik Chakra UI gebruik, is de a11y van de website redelijk goed, omdat je de components een eigen HTML-element kan meegeven.
+
+## Typescript
+Ook heb ik gebruik gemaakt van Typescript. Typescript is een programmeertaal die gemaakt is door Microsoft. Met behulp van Typescript, kan ik props types en interfaces meegeven, zodat de developer die mijn code leest weet wat voor een type de props zijn. Ook is Typescript erg handig om errors te voorkomen, zodat het developen van mijn project sneller gaat.
+
+![Typescript_logo_2020 svg](https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png)
+
+
 Na de bouwfase, ben ik verder gegaan naar de testfase.
 
 
