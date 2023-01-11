@@ -2,6 +2,20 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 
 ## Pen en papieren breakdown schetsen
 
+
+### Card component
+![card-component](https://user-images.githubusercontent.com/34651215/211907168-7b0e08ae-2146-44a4-8aec-9b8fef37176b.jpg)
+
+### Mobiele schetsen
+![mobiele-schetsen](https://user-images.githubusercontent.com/34651215/211907246-3ac2518d-4d48-46a1-a84e-24d2d2b5302b.jpg)
+
+### Workout detail schetsen
+![workout-detail-schetsen](https://user-images.githubusercontent.com/34651215/211907379-1d0eb67b-173a-423e-86f5-8047c3b317da.jpg)
+
+### Empty state schetsen
+![empty-state-schetsen](https://user-images.githubusercontent.com/34651215/211907435-58d83971-1488-4b1c-8241-d550db7adcca.jpg)
+
+
 ## Figma Prototype
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
