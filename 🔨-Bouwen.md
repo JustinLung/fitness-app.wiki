@@ -26,6 +26,29 @@ export const workoutsQuery = `query Workouts {
     }}`;
 ```
 
+### Conditional Rendering
+Zelf heb ik ook gebruik gemaakt van conditional rendering. Stel je voor dat er geen workouts (of maaltijden) in het CMS staan. Hoe weet de gebruiker dat er niks te zien is?
+
+```js
+export default function Home({ workouts, meals }: any) {
+<CardSlider cardSectionHeading="Featured Workouts" cardSectionLink="/workouts">
+        {workouts.length === 0 ? (
+          <Text>No workouts yet</Text>
+        ) : workouts.map((workout: any) => {
+          return (
+            <FitCard
+              key={workout.id}
+              cardLink={`/workout/${workout.id}`}
+              cardName={workout.workoutTitle}
+              cardDescription={workout.workoutDescription}
+              cardImage={workout.workoutImage.url}
+              cardTime={workout.workoutTime}
+            />
+          )
+        })}
+      </CardSlider>
+}
+```
 Na de bouwfase, ben ik verder gegaan naar de testfase.
 
 
