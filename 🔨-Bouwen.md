@@ -27,7 +27,7 @@ export const workoutsQuery = `query Workouts {
 ```
 
 ### Conditional Rendering
-Zelf heb ik ook gebruik gemaakt van conditional rendering. Stel je voor dat er geen workouts (of maaltijden) in het CMS staan. Hoe weet de gebruiker dat er niks te zien is?
+Zelf heb ik ook gebruik gemaakt van conditional rendering. Stel je voor dat er geen workouts (of maaltijden) in het CMS staan. Hoe weet de gebruiker dat er niks te zien is? Hieronder zie je een voorbeeld hoe ik dat heb gedaan.
 
 ```js
 export default function Home({ workouts, meals }: any) {
