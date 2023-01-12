@@ -2,8 +2,8 @@ Na de ontwerpfase, ben ik verder gegaan naar de bouwfase. Tijdens dit project be
 
 ## Next.JS
 Next.js is een framework gebouwd op React. Hierbij worden SSR en SSG in dit framework toegepast. 
-![1200px-Nextjs-logo svg](https://user-images.githubusercontent.com/34651215/211908272-0844e8bc-a933-4916-badc-9f136f703382.png)
-
+<img src="https://user-images.githubusercontent.com/34651215/211908272-0844e8bc-a933-4916-badc-9f136f703382.png" alt="Nextjs Logo" width="300">
+ 
 ## Hygraph
 Verder heb ik het headless CMS Hygraph gebruikt. Hierbij worden er maaltijden en workouts gerendered in mijn applicatie. Hygraph is een headless CMS waarbij de data wordt opgehaald met behulp van GraphQL. Hierdoor kan ik een aantal queries schrijven die ik specifiek nodig heb.
 
