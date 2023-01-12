@@ -22,4 +22,6 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 ![fitcheck-home-page](https://user-images.githubusercontent.com/34651215/211917261-e3776c19-416f-486a-b690-e7c702883fb8.png)
 ![fitheck-detail-workout-page](https://user-images.githubusercontent.com/34651215/211917688-16f948c5-5bb8-4523-b9ed-0f82deb9380d.png)
 
+## Feedback
+
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
