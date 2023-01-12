@@ -59,6 +59,8 @@ Aangezien ik Chakra UI gebruik, is de a11y van de website redelijk goed, omdat j
 ## Typescript
 Ook heb ik gebruik gemaakt van Typescript. Typescript is een programmeertaal die gemaakt is door Microsoft. Met behulp van Typescript, kan ik props types en interfaces meegeven, zodat de developer die mijn code leest weet wat voor een type de props zijn. Ook is Typescript erg handig om errors te voorkomen, zodat het developen van mijn project sneller gaat.
 
+<img src="https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png" alt="typescript logo" width="300">
+
 ## Progressive Web App
 Naast het gebruik maken van de bovenstaande technologieën, heb ik van mijn site een PWA ervan gemaakt. Hierbij kan mijn site als applicatie worden gedownload en deze gebruikt worden op mijn device. Hetzelfde geld voor op mobiele devices. 
 
@@ -108,9 +110,6 @@ Nadat ik de manifest.json heb geplaatst in de public folder, ging ik via de ```_
 ```
 
 Na deze stap, kon ik in mijn next.config.js file de next-pwa package toepassen en een aantal configuraties aanzetten. 
-
-<img src="https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png" alt="typescript logo" width="300">
-
 
 Na de bouwfase, ben ik verder gegaan naar de testfase.
 
