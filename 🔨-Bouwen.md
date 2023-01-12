@@ -109,7 +109,7 @@ Nadat ik de manifest.json heb geplaatst in de public folder, ging ik via de ```_
 
 Na deze stap, kon ik in mijn next.config.js file de next-pwa package toepassen en een aantal configuraties aanzetten. 
 
-<img src="https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png" alt="typescript logo" width="600">
+<img src="https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png" alt="typescript logo" width="300">
 
 
 Na de bouwfase, ben ik verder gegaan naar de testfase.
