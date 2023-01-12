@@ -59,6 +59,56 @@ Aangezien ik Chakra UI gebruik, is de a11y van de website redelijk goed, omdat j
 ## Typescript
 Ook heb ik gebruik gemaakt van Typescript. Typescript is een programmeertaal die gemaakt is door Microsoft. Met behulp van Typescript, kan ik props types en interfaces meegeven, zodat de developer die mijn code leest weet wat voor een type de props zijn. Ook is Typescript erg handig om errors te voorkomen, zodat het developen van mijn project sneller gaat.
 
+## Progressive Web App
+Naast het gebruik maken van de bovenstaande technologieën, heb ik van mijn site een PWA ervan gemaakt. Hierbij kan mijn site als applicatie worden gedownload en deze gebruikt worden op mijn device. Hetzelfde geld voor op mobiele devices. 
+
+Als eerst was ik begonnen om in mijn Next.js project een manifest.json te ontwikkelen. Hierdoor kon ik bepaalde meta-data beschrijven, zoals het icoon van de app, thema-kleur, naam van de applicatie etc. 
+
+```js
+{
+    "theme_color": "#000000",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "scope": "/",
+    "start_url": "/",
+    "name": "Fitcheck",
+    "short_name": "Fitcheck",
+    "description": "Next generation fitness & food app",
+    "icons": [
+        {
+            "src": "/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-256x256.png",
+            "sizes": "256x256",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-384x384.png",
+            "sizes": "384x384",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
+```
+
+Nadat ik de manifest.json heb geplaatst in de public folder, ging ik via de ```_document.tsx``` in de head de manifest.json file aanroepen.
+
+```html
+        <link rel="manifest" href="/manifest.json" />
+        <link rel="apple-touch-icon" href="/icon.png" />
+        <meta name="theme-color" content="#fff" />
+```
+
+Na deze stap, kon ik in mijn next.config.js file de next-pwa package toepassen en een aantal configuraties aanzetten. 
+
 ![Typescript_logo_2020 svg](https://user-images.githubusercontent.com/34651215/211910097-8ee0a045-7b49-4205-ba93-706a1f4eed2f.png)
 
 
