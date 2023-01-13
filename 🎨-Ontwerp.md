@@ -23,5 +23,9 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 ![fitheck-detail-workout-page](https://user-images.githubusercontent.com/34651215/211917688-16f948c5-5bb8-4523-b9ed-0f82deb9380d.png)
 
 ## Feedback
+Tijdens de code en design review heb ik wat feedback ontvangen. 
+
+### Logo gebruik
+Aangezien mijn logo nerges wordt gebruikt, is het misschien handig om dit toe te passen.
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
