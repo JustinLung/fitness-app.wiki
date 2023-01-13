@@ -26,6 +26,7 @@ Na de analysefase ben ik verder gegaan naar de ontwerpfase. Hierbij heb ik tijde
 Tijdens de code en design review heb ik wat feedback ontvangen. 
 
 ### Logo gebruik
-Aangezien mijn logo nerges wordt gebruikt, is het misschien handig om dit toe te passen.
+- Aangezien mijn logo nerges wordt gebruikt, is het misschien handig om dit toe te passen.
+- Misschien bij mijn project nog een secundaire kleur toepassen aan de website, zodat het levender wordt. 
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
