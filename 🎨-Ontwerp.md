@@ -28,5 +28,6 @@ Tijdens de code en design review heb ik wat feedback ontvangen.
 - Misschien bij mijn project nog een secundaire kleur toepassen aan de website, zodat het levender wordt. 
 - Ook heb ik wat feedback ontvangen, over het gebruiken van mijn active states. Zelf gebruik ik op dit moment de kleur blauw, maar het zou cleaner zijn als de opacity wat lager is (of grijs) om te laten zien welke pagina de user zit.
 - Verder heb ik ook feedback ontvangen om een indicator te gebruiken voor de slides. Nu weet de gebruiker niet echt hoe je kan gaan navigeren door de cards.
+- Ook heb ik wat feedback ontvangen over de detail pagina. In de workout detail pagina, waren de oefeningen niet goed uitgelijnd met elkaar. Hierdoor komt het design onrustig over. Hierbij heb ik als advies gekregen om de oefeningen in een tabel te zetten, zodat het allemaal wat netter uitgelijnt is. 
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
