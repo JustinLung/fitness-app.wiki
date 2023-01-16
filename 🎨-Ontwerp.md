@@ -28,6 +28,12 @@ Tijdens de code en design review heb ik wat feedback ontvangen.
 - Misschien bij mijn project nog een secundaire kleur toepassen aan de website, zodat het levender wordt. 
 - Ook heb ik wat feedback ontvangen, over het gebruiken van mijn active states. Zelf gebruik ik op dit moment de kleur blauw, maar het zou cleaner zijn als de opacity wat lager is (of grijs) om te laten zien welke pagina de user zit.
 - Verder heb ik ook feedback ontvangen om een indicator te gebruiken voor de slides. Nu weet de gebruiker niet echt hoe je kan gaan navigeren door de cards.
+- In de detail page, waren de oefeningen niet goed uitgelijnt en zag het er erg onrustig uit. Als advies heb ik hiervoor gekregen om een table ervoor te gaan gebruiken.
 - Ook heb ik wat feedback ontvangen over de detail pagina. In de workout detail pagina, waren de oefeningen niet goed uitgelijnd met elkaar. Hierdoor komt het design onrustig over. Hierbij heb ik als advies gekregen om de oefeningen in een tabel te zetten, zodat het allemaal wat netter uitgelijnt is. 
+
+## Ontwerp na feedback
+<img width="362" alt="Screenshot 2023-01-16 at 16 05 41" src="https://user-images.githubusercontent.com/34651215/212709430-455e0201-f204-45e5-9219-900a8ef3b79f.png">
+<img width="359" alt="Screenshot 2023-01-16 at 16 06 46" src="https://user-images.githubusercontent.com/34651215/212709634-5c496630-0b17-4174-b75a-ca1985c35908.png">
+
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
