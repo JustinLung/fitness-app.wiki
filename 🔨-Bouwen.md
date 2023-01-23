@@ -111,6 +111,11 @@ Nadat ik de manifest.json heb geplaatst in de public folder, ging ik via de ```_
 
 Na deze stap, kon ik in mijn next.config.js file de next-pwa package toepassen en een aantal configuraties aanzetten. 
 
+## Mijn mening
+
+### Developer Experience
+Zelf vond ik het gebruik maken van NextJS, Chakra en Hygraph een leuke uitdaging geweest en dingen zoals conditional rendering vond ik erg leuk om te gebruiken.
+
 Na de bouwfase, ben ik verder gegaan naar de testfase.
 
 
